@@ -16,9 +16,9 @@ A race of space rovers on different surfaces, such as a sand pit and a soft pit.
 
 Group 2:
 
-On Course
+Obstacle Course 
 
-A simulation game that involved 
+A simulation game where two kids play at the same time, but try to solve different parts of the game. The game would encourage kids of different ages to work together by having sections that only small children can solve and certain other parts of the game that older children can solve.
 
 Group 3:
 
@@ -43,4 +43,3 @@ The adult researchers also expected that the testers who provided feedback on th
 This was a lesson learned for us to ask questions and provide prompts to both the child designers and adult testers. For the child designers, the prompts would help them stay on track with what the objective is (i.e., to design a Galactic Builders exhibit), and asking questions of them as they are building their prototypes would help the adult researchers understand the desire they are trying to express with the type of exhibit they would like to see at Port Discovery.
 
 Asking prompts and questions of the testers would also help the researchers to get better feedback and understand the reasoning behind the comments they wrote down on post-its. For example, the storyboard describing the mission brief of the rocket crash and the challenge to the space engineer to build a rover to find their rocket was “an appalling challenge for kids all ages”. We could have asked the tester why they felt that way, and if there was a better challenge we could present to the children who visited Galactic Builders. The tester also suggested having different challenges so that the kids can build four or five different kinds of rovers. The research team could have asked the tester what type of challenges they had in mind? Did they think the kids need to have other challenges besides building rovers? 
-
